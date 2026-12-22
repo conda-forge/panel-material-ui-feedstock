@@ -1,5 +1,5 @@
 {% set name = "panel-material-ui" %}
-{% set version = "0.17.0" %}
+{% set version = "0.18.0" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/panel_material_ui-{{ version }}.tar.gz
-  sha256: 8de73566ce3bda6077870dc393557341e177f55a456934d35cbd6b23a91f676c
+  sha256: 0685ec72ad53e5ebc4ed15c47071bcb2d77d916ba562d6c1b0b448e50e775a85
 
 build:
   noarch: python
